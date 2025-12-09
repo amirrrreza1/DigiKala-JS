@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { PopularCityType } from "../global";
 
 const popularCities = async () => {
   try {
-    let data= await dataFetcher("/popularCities");
-    const PopularCities = data.map((item: PopularCityType) => {
+    const popularCitiesData = data.popularCities as PopularCityType[];
+    const PopularCities = popularCitiesData.map((item: PopularCityType) => {
       return `<swiper-slide class="border-[1px] border-black/40 rounded-xl flex justify-center items-center gap-1 mx-1 text-[14px]">
       ${item.text}
         <img src="./Images/SVG/ToRightIcon.svg" alt="to left" width="15">

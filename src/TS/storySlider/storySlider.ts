@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { storySliderType } from "../global";
 
 const storySlider = async (): Promise<void> => {
   try {
-    let data= await dataFetcher("/storySlider");
-    const slides = data.map((item: storySliderType) => {
+    const storySliderData= data.storySlider as storySliderType[];
+    const slides = storySliderData.map((item: storySliderType) => {
       return `<swiper-slide class="w-full p-[10px] flex flex-col justify-center items-center gap-[10px]">
                     <div class="p-[2.5px]  bg-gradient-to-r from-[#e03d96] to-[#7d4c9e] w-fit rounded-full">
                         <div class="w-[74px] h-[74px] bg-white p-[3px] rounded-full">

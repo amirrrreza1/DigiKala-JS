@@ -1,5 +1,3 @@
 import { defineConfig } from "vite";
 
-export default defineConfig({
-  base: "/Digikala-API/",
-});
+export default defineConfig({});

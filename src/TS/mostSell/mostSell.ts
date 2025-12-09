@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { MostSellType } from "../global";
 
 const mostSell = async () => {
   try {
-    let data = await dataFetcher("/mostSell");
-    const MostSell = data.map((item: MostSellType) => {
+    const mostSellData = data.mostSell as MostSellType[];
+    const MostSell = mostSellData.map((item: MostSellType) => {
       return `<swiper-slide>
                     <div class="flex justify-between items-center gap-x-3 p-[15px]">
                         <img width="80px" height="80px" src="${item.src}" alt="${item.alt}">

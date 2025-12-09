@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { FeaturesType } from "../global";
 
 const features = async (): Promise<void> => {
   try {
-    let data = await dataFetcher("/features");
-    const items = data.map((item: FeaturesType) => {
+    const featuresData = data.features as FeaturesType[];
+    const items = featuresData.map((item: FeaturesType) => {
       return `<div class="w-[20%] flex flex-col justify-center items-center">
                 <img src="${item.src}" alt="${item.alt}">
                 <div class="text-black/70 text-[13px]">${item.text}</div>

@@ -2,183 +2,177 @@
   "icons": [
     {
       "id": 1,
-      "src": "/Images/icons/icon-1.png",
+      "src": "./Images/icons/icon-1.png",
       "alt": "iconImg-1",
       "text": "سوپرمارکت دیجیکالا"
     },
     {
       "id": 2,
-      "src": "/Images/icons/icon-2.png",
+      "src": "./Images/icons/icon-2.png",
       "alt": "iconImg-2",
       "text": "دریافت وام"
     },
     {
       "id": 3,
-      "src": "/Images/icons/icon-3.png",
+      "src": "./Images/icons/icon-3.png",
       "alt": "iconImg-3",
       "text": "خرید موبایل کارکرده"
     },
     {
       "id": 4,
-      "src": "/Images/icons/icon-4.png",
+      "src": "./Images/icons/icon-4.png",
       "alt": "iconImg-4",
       "text": "طلای دیجیتال"
     },
     {
       "id": 5,
-      "src": "/Images/icons/icon-5.png",
+      "src": "./Images/icons/icon-5.png",
       "alt": "iconImg-5",
       "text": "پلاس"
     },
     {
       "id": 6,
-      "src": "/Images/icons/icon-6.png",
+      "src": "./Images/icons/icon-6.png",
       "alt": "iconImg-6",
       "text": "برای زاگرس"
     },
     {
       "id": 7,
-      "src": "/Images/icons/icon-7.png",
+      "src": "./Images/icons/icon-7.png",
       "alt": "iconImg-7",
       "text": "آیفون 16 برنده شو"
     },
     {
       "id": 8,
-      "src": "/Images/icons/icon-8.png",
+      "src": "./Images/icons/icon-8.png",
       "alt": "iconImg-8",
       "text": "انبارتکانی مد و پوشاک"
     },
     {
       "id": 9,
-      "src": "/Images/icons/icon-9.png",
+      "src": "./Images/icons/icon-9.png",
       "alt": "iconImg-9",
       "text": "دیجیکالا بیزینس"
-    },
-    {
-      "id": 10,
-      "src": "/Images/icons/icon-10.png",
-      "alt": "iconImg-10",
-      "text": "بیشتر"
     }
   ],
   "storySlider": [
     {
       "id": 1,
-      "src": "/Images/story/storyImg-1.png",
+      "src": "./Images/story/storyImg-1.png",
       "alt": "storyIMG-1",
       "text": "عود کشمیری"
     },
     {
       "id": 2,
-      "src": "/Images/story/storyImg-2.png",
+      "src": "./Images/story/storyImg-2.png",
       "alt": "storyIMG-2",
       "text": "ببین آبسال چه کرده"
     },
     {
       "id": 3,
-      "src": "/Images/story/storyImg-3.png",
+      "src": "./Images/story/storyImg-3.png",
       "alt": "storyIMG-3",
       "text": "راهنمای کامل خرید تبلت 10 تا 15 میلیون تومان"
     },
     {
       "id": 4,
-      "src": "/Images/story/storyImg-4.png",
+      "src": "./Images/story/storyImg-4.png",
       "alt": "storyIMG-4",
       "text": "موتور hlx150"
     },
     {
       "id": 5,
-      "src": "/Images/story/storyImg-5.png",
+      "src": "./Images/story/storyImg-5.png",
       "alt": "storyIMG-5",
       "text": "کلید کاربردی"
     },
     {
       "id": 6,
-      "src": "/Images/story/storyImg-6.png",
+      "src": "./Images/story/storyImg-6.png",
       "alt": "storyIMG-6",
       "text": "خیلی کیوتههه"
     },
     {
       "id": 7,
-      "src": "/Images/story/storyImg-7.png",
+      "src": "./Images/story/storyImg-7.png",
       "alt": "storyIMG-7",
       "text": "واقعا زیبا نیست"
     },
     {
       "id": 8,
-      "src": "/Images/story/storyImg-8.png",
+      "src": "./Images/story/storyImg-8.png",
       "alt": "storyIMG-8",
       "text": "مایع ظرفشویی نذار رو سینکت"
     },
     {
       "id": 9,
-      "src": "/Images/story/storyImg-9.png",
+      "src": "./Images/story/storyImg-9.png",
       "alt": "storyIMG-9",
       "text": "آنباکس به سبک اسپایدر من"
     },
     {
       "id": 10,
-      "src": "/Images/story/storyImg-10.png",
+      "src": "./Images/story/storyImg-10.png",
       "alt": "storyIMG-10",
       "text": "آپشن میخوای؟"
     },
     {
       "id": 11,
-      "src": "/Images/story/storyImg-11.png",
+      "src": "./Images/story/storyImg-11.png",
       "alt": "storyIMG-11",
       "text": "مخصوص دمی بازا"
     },
     {
       "id": 12,
-      "src": "/Images/story/storyImg-12.png",
+      "src": "./Images/story/storyImg-12.png",
       "alt": "storyIMG-12",
       "text": "تجهیزات کمپ جنوب"
     },
     {
       "id": 13,
-      "src": "/Images/story/storyImg-13.png",
+      "src": "./Images/story/storyImg-13.png",
       "alt": "storyIMG-13",
       "text": "مشاور خرید هدفون تا سقف 4 میلیون"
     },
     {
       "id": 14,
-      "src": "/Images/story/storyImg-14.png",
+      "src": "./Images/story/storyImg-14.png",
       "alt": "storyIMG-14",
       "text": "تلویزیون چی بخرم؟"
     },
     {
       "id": 15,
-      "src": "/Images/story/storyImg-15.png",
+      "src": "./Images/story/storyImg-15.png",
       "alt": "storyIMG-15",
       "text": "سر اگزوز ریموس"
     },
     {
       "id": 16,
-      "src": "/Images/story/storyImg-16.png",
+      "src": "./Images/story/storyImg-16.png",
       "alt": "storyIMG-16",
       "text": "برای گوشی خوبه؟"
     },
     {
       "id": 17,
-      "src": "/Images/story/storyImg-17.png",
+      "src": "./Images/story/storyImg-17.png",
       "alt": "storyIMG-17",
       "text": "پرز لباستو بگیر"
     },
     {
       "id": 18,
-      "src": "/Images/story/storyImg-18.png",
+      "src": "./Images/story/storyImg-18.png",
       "alt": "storyIMG-18",
       "text": "تبلت چی بخرم؟"
     },
     {
       "id": 19,
-      "src": "/Images/story/storyImg-19.png",
+      "src": "./Images/story/storyImg-19.png",
       "alt": "storyIMG-19",
       "text": "پانچ دلی"
     },
     {
       "id": 20,
-      "src": "/Images/story/storyImg-20.png",
+      "src": "./Images/story/storyImg-20.png",
       "alt": "storyIMG-20",
       "text": "راهنمای خرید پوشاک تا ده میلیون تومان"
     }
@@ -186,97 +180,97 @@
   "categorizeShopping": [
     {
       "id": 1,
-      "src": "/Images/categorizeShopping/categorizeShopping-1.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-1.png",
       "alt": "img-1",
       "text": "موبایل"
     },
     {
       "id": 2,
-      "src": "/Images/categorizeShopping/categorizeShopping-2.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-2.png",
       "alt": "img-2",
       "text": "کالای دیجیتال"
     },
     {
       "id": 3,
-      "src": "/Images/categorizeShopping/categorizeShopping-3.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-3.png",
       "alt": "img-3",
       "text": "کتاب, لوازم تحریر و هنر"
     },
     {
       "id": 4,
-      "src": "/Images/categorizeShopping/categorizeShopping-4.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-4.png",
       "alt": "img-4",
       "text": "خانه و آشپزخانه"
     },
     {
       "id": 5,
-      "src": "/Images/categorizeShopping/categorizeShopping-5.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-5.png",
       "alt": "img-5",
       "text": "لوازم خانگی برقی"
     },
     {
       "id": 6,
-      "src": "/Images/categorizeShopping/categorizeShopping-6.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-6.png",
       "alt": "img-6",
       "text": "مد و پوشاک"
     },
     {
       "id": 7,
-      "src": "/Images/categorizeShopping/categorizeShopping-7.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-7.png",
       "alt": "img-7",
       "text": "طلا و نقره"
     },
     {
       "id": 8,
-      "src": "/Images/categorizeShopping/categorizeShopping-8.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-8.png",
       "alt": "img-8",
       "text": "آرایشی بهداشتی"
     },
     {
       "id": 9,
-      "src": "/Images/categorizeShopping/categorizeShopping-9.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-9.png",
       "alt": "img-9",
       "text": "تجهیزات پزشکی و سلامت"
     },
     {
       "id": 10,
-      "src": "/Images/categorizeShopping/categorizeShopping-10.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-10.png",
       "alt": "img-10",
       "text": "ورزش و سفر"
     },
     {
       "id": 11,
-      "src": "/Images/categorizeShopping/categorizeShopping-11.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-11.png",
       "alt": "img-11",
       "text": "خودرو و موتورسیکلت"
     },
     {
       "id": 12,
-      "src": "/Images/categorizeShopping/categorizeShopping-12.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-12.png",
       "alt": "img-12",
       "text": "ابزرا آلات و تجهیزات"
     },
     {
       "id": 13,
-      "src": "/Images/categorizeShopping/categorizeShopping-13.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-13.png",
       "alt": "img-13",
       "text": "کارت هدیه و گیفت کارت"
     },
     {
       "id": 14,
-      "src": "/Images/categorizeShopping/categorizeShopping-14.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-14.png",
       "alt": "img-14",
       "text": "کالای خوراکی و اساسی"
     },
     {
       "id": 15,
-      "src": "/Images/categorizeShopping/categorizeShopping-15.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-15.png",
       "alt": "img-15",
       "text": "اسباب بازی , کودک و نوزاد"
     },
     {
       "id": 16,
-      "src": "/Images/categorizeShopping/categorizeShopping-16.png",
+      "src": "./Images/categorizeShopping/categorizeShopping-16.png",
       "alt": "img-16",
       "text": "محصولات بومی و محلی"
     }
@@ -285,154 +279,154 @@
     {
       "id": 1,
       "category": "موبایل",
-      "src1": "/public/Images/clientTaste/phone-1.png",
-      "src2": "/public/Images/clientTaste/phone-2.png",
-      "src3": "/public/Images/clientTaste/phone-3.png",
-      "src4": "/public/Images/clientTaste/phone-4.png"
+      "src1": "./Images/clientTaste/phone-1.png",
+      "src2": "./Images/clientTaste/phone-2.png",
+      "src3": "./Images/clientTaste/phone-3.png",
+      "src4": "./Images/clientTaste/phone-4.png"
     },
     {
       "id": 2,
       "category": "کاور گوشی",
-      "src1": "/public/Images/clientTaste/protector-1.png",
-      "src2": "/public/Images/clientTaste/protector-2.png",
-      "src3": "/public/Images/clientTaste/protector-3.png",
-      "src4": "/public/Images/clientTaste/protector-4.png"
+      "src1": "./Images/clientTaste/protector-1.png",
+      "src2": "./Images/clientTaste/protector-2.png",
+      "src3": "./Images/clientTaste/protector-3.png",
+      "src4": "./Images/clientTaste/protector-4.png"
     },
     {
       "id": 3,
       "category": "هدفون و هدست",
-      "src1": "/public/Images/clientTaste/headphone-1.png",
-      "src2": "/public/Images/clientTaste/headphone-2.png",
-      "src3": "/public/Images/clientTaste/headphone-3.png",
-      "src4": "/public/Images/clientTaste/headphone-4.png"
+      "src1": "./Images/clientTaste/headphone-1.png",
+      "src2": "./Images/clientTaste/headphone-2.png",
+      "src3": "./Images/clientTaste/headphone-3.png",
+      "src4": "./Images/clientTaste/headphone-4.png"
     },
     {
       "id": 4,
       "category": "لپتاپ",
-      "src1": "/public/Images/clientTaste/laptop-1.png",
-      "src2": "/public/Images/clientTaste/laptop-2.png",
-      "src3": "/public/Images/clientTaste/laptop-3.png",
-      "src4": "/public/Images/clientTaste/laptop-4.png"
+      "src1": "./Images/clientTaste/laptop-1.png",
+      "src2": "./Images/clientTaste/laptop-2.png",
+      "src3": "./Images/clientTaste/laptop-3.png",
+      "src4": "./Images/clientTaste/laptop-4.png"
     }
   ],
   "clientTaste2": [
     {
       "id": 1,
       "category": "اسپیکر",
-      "src1": "/public/Images/clientTaste2/speaker-1.jpg",
-      "src2": "/public/Images/clientTaste2/speaker-2.png",
-      "src3": "/public/Images/clientTaste2/speaker-3.png",
-      "src4": "/public/Images/clientTaste2/speaker-4.png"
+      "src1": "./Images/clientTaste2/speaker-1.jpg",
+      "src2": "./Images/clientTaste2/speaker-2.png",
+      "src3": "./Images/clientTaste2/speaker-3.png",
+      "src4": "./Images/clientTaste2/speaker-4.png"
     },
     {
       "id": 2,
       "category": "ساعت مردانه",
-      "src1": "/public/Images/clientTaste2/clock-1.png",
-      "src2": "/public/Images/clientTaste2/clock-2.png",
-      "src3": "/public/Images/clientTaste2/clock-3.png",
-      "src4": "/public/Images/clientTaste2/clock-4.png"
+      "src1": "./Images/clientTaste2/clock-1.png",
+      "src2": "./Images/clientTaste2/clock-2.png",
+      "src3": "./Images/clientTaste2/clock-3.png",
+      "src4": "./Images/clientTaste2/clock-4.png"
     },
     {
       "id": 3,
       "category": "ساعت زنانه",
-      "src1": "/public/Images/clientTaste2/clockw-1.png",
-      "src2": "/public/Images/clientTaste2/clockw-2.png",
-      "src3": "/public/Images/clientTaste2/clockw-3.jpg",
-      "src4": "/public/Images/clientTaste2/clockw-4.png"
+      "src1": "./Images/clientTaste2/clockw-1.png",
+      "src2": "./Images/clientTaste2/clockw-2.png",
+      "src3": "./Images/clientTaste2/clockw-3.jpg",
+      "src4": "./Images/clientTaste2/clockw-4.png"
     },
     {
       "id": 4,
       "category": "لوازم خودرو",
-      "src1": "/public/Images/clientTaste2/car-1.png",
-      "src2": "/public/Images/clientTaste2/car-2.png",
-      "src3": "/public/Images/clientTaste2/car-3.png",
-      "src4": "/public/Images/clientTaste2/car-4.png"
+      "src1": "./Images/clientTaste2/car-1.png",
+      "src2": "./Images/clientTaste2/car-2.png",
+      "src3": "./Images/clientTaste2/car-3.png",
+      "src4": "./Images/clientTaste2/car-4.png"
     }
   ],
   "mostPopularBrands": [
     {
       "id": 1,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-1.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-1.png",
       "alt": "mostPopularImages_1"
     },
     {
       "id": 3,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-3.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-3.png",
       "alt": "mostPopularImages_3"
     },
     {
       "id": 4,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-4.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-4.png",
       "alt": "mostPopularImages_4"
     },
     {
       "id": 5,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-5.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-5.png",
       "alt": "mostPopularImages_5"
     },
     {
       "id": 6,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-6.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-6.png",
       "alt": "mostPopularImages_6"
     },
     {
       "id": 7,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-7.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-7.png",
       "alt": "mostPopularImages_7"
     },
     {
       "id": 8,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-8.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-8.png",
       "alt": "mostPopularImages_8"
     },
     {
       "id": 9,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-9.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-9.png",
       "alt": "mostPopularImages_9"
     },
     {
       "id": 10,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-10.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-10.png",
       "alt": "mostPopularImages_10"
     },
     {
       "id": 11,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-11.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-11.png",
       "alt": "mostPopularImages_11"
     },
     {
       "id": 12,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-12.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-12.png",
       "alt": "mostPopularImages_12"
     },
     {
       "id": 13,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-13.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-13.png",
       "alt": "mostPopularImages_13"
     },
     {
       "id": 14,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-14.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-14.png",
       "alt": "mostPopularImages_14"
     },
     {
       "id": 15,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-15.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-15.png",
       "alt": "mostPopularImages_15"
     },
     {
       "id": 16,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-16.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-16.png",
       "alt": "mostPopularImages_16"
     },
     {
       "id": 17,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-17.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-17.png",
       "alt": "mostPopularImages_17"
     },
     {
       "id": 18,
-      "src": "/Images/mostPopularBrand/mostPopularBrands-18.png",
+      "src": "./Images/mostPopularBrand/mostPopularBrands-18.png",
       "alt": "mostPopularImages_18"
     }
   ],
@@ -567,78 +561,78 @@
   "partnerShip": [
     {
       "id": 1,
-      "src": "/Images/partnerShip/partnerShip-1/partnerShip-1.png",
+      "src": "./Images/partnerShip/partnerShip-1/partnerShip-1.png",
       "alt": "img-1"
     },
     {
       "id": 2,
-      "src": "/Images/partnerShip/partnerShip-1/partnerShip-2.png",
+      "src": "./Images/partnerShip/partnerShip-1/partnerShip-2.png",
       "alt": "img-2"
     },
     {
       "id": 3,
-      "src": "/Images/partnerShip/partnerShip-1/partnerShip-3.png",
+      "src": "./Images/partnerShip/partnerShip-1/partnerShip-3.png",
       "alt": "img-3"
     },
     {
       "id": 4,
-      "src": "/Images/partnerShip/partnerShip-1/partnerShip-4.png",
+      "src": "./Images/partnerShip/partnerShip-1/partnerShip-4.png",
       "alt": "img-4"
     }
   ],
   "partnerShip2": [
     {
       "id": 1,
-      "src": "/Images/partnerShip/partnerShip-2/partnerShip2-1.png",
+      "src": "./Images/partnerShip/partnerShip-2/partnerShip2-1.png",
       "alt": "img-1"
     },
     {
       "id": 2,
-      "src": "/Images/partnerShip/partnerShip-2/partnerShip2-2.png",
+      "src": "./Images/partnerShip/partnerShip-2/partnerShip2-2.png",
       "alt": "img-2"
     }
   ],
   "partnerShip3": [
     {
       "id": 1,
-      "src": "/Images/partnerShip/partnerShip-3/partnerShip3-1.png",
+      "src": "./Images/partnerShip/partnerShip-3/partnerShip3-1.png",
       "alt": "img-1"
     },
     {
       "id": 2,
-      "src": "/Images/partnerShip/partnerShip-3/partnerShip3-2.gif",
+      "src": "./Images/partnerShip/partnerShip-3/partnerShip3-2.gif",
       "alt": "img-2"
     }
   ],
   "partnerShip4": [
     {
       "id": 1,
-      "src": "/Images/partnerShip/partnerShip-4/partnership4-1.png",
+      "src": "./Images/partnerShip/partnerShip-4/partnership4-1.png",
       "alt": "img-1"
     }
   ],
   "readingBlog": [
     {
       "id": 1,
-      "src": "/Images/ReadingBlog/readingBlog-1.png",
+      "src": "./Images/ReadingBlog/readingBlog-1.png",
       "alt": "img-1",
       "text": "جنگ بعد صنعت گیم بر سر کنسول دستی خواهد بود."
     },
     {
       "id": 2,
-      "src": "/Images/ReadingBlog/readingBlog-2.png",
+      "src": "./Images/ReadingBlog/readingBlog-2.png",
       "alt": "img-2",
       "text": "بهترین فیلم های آخرالزمانی جدید که باید ببینید"
     },
     {
       "id": 3,
-      "src": "/Images/ReadingBlog/readingBlog-3.png",
+      "src": "./Images/ReadingBlog/readingBlog-3.png",
       "alt": "img-3",
       "text": "آموزش نکات کلیدی پرورش گیاه"
     },
     {
       "id": 4,
-      "src": "/Images/ReadingBlog/readingBlog-4.png",
+      "src": "./Images/ReadingBlog/readingBlog-4.png",
       "alt": "img-4",
       "text": "هرآنچه درباره فیلم چهارشگفت انگیز:نخستین گام ها  میدانیم"
     }
@@ -753,7 +747,7 @@
     },
     {
       "id": 4,
-      "src": "./Images/mainSlider/mainSlider-4.png",
+      "src": "./Images/mainSlider/mainSlider-4.gif",
       "alt": "mainSlider-4"
     },
     {
@@ -783,7 +777,7 @@
     },
     {
       "id": 10,
-      "src": "./Images/mainSlider/mainSlider-10.png",
+      "src": "./Images/mainSlider/mainSlider-10.gif",
       "alt": "mainSlider-10"
     },
     {
@@ -838,31 +832,31 @@
   "features": [
     {
       "id": 1,
-      "src": "/Images/SVG/expressDelivery.svg",
+      "src": "./Images/SVG/expressDelivery.svg",
       "alt": "features-1",
       "text": "امکان تحویل اکسپرس"
     },
     {
       "id": 2,
-      "src": "/Images/SVG/payInPlace.svg",
+      "src": "./Images/SVG/payInPlace.svg",
       "alt": "features-2",
       "text": "امکان پرداخت در محل"
     },
     {
       "id": 3,
-      "src": "/Images/SVG/24-7Support.svg",
+      "src": "./Images/SVG/24-7Support.svg",
       "alt": "features-3",
       "text": "۷ روز ﻫﻔﺘﻪ، ۲۴ ﺳﺎﻋﺘﻪ"
     },
     {
       "id": 4,
-      "src": "/Images/SVG/7DaysReturn.svg",
+      "src": "./Images/SVG/7DaysReturn.svg",
       "alt": "features-4",
       "text": "هفت روز ضمانت بازگشت کالا"
     },
     {
       "id": 5,
-      "src": "/Images/SVG/itemOriginality.svg",
+      "src": "./Images/SVG/itemOriginality.svg",
       "alt": "features-5",
       "text": "ضمانت اصل بودن کالا"
     }
@@ -1125,98 +1119,3780 @@
       "purePrice": "280.000"
     }
   ],
-  "HighlightDigiSevices":[
+  "popularCities": [
     {
-      "id":1,
+      "id": 1,
+      "text": "تهران"
+    },
+    {
+      "id": 2,
+      "text": "کرج"
+    },
+    {
+      "id": 3,
+      "text": "اصفحان"
+    },
+    {
+      "id": 4,
+      "text": "مشهد"
+    },
+    {
+      "id": 5,
+      "text": "ساری"
+    },
+    {
+      "id": 6,
+      "text": "رشت"
+    },
+    {
+      "id": 7,
+      "text": "اهواز"
+    },
+    {
+      "id": 8,
+      "text": "تبریز"
+    },
+    {
+      "id": 9,
+      "text": "شیراز"
+    },
+    {
+      "id": 10,
+      "text": "ارومیه"
+    }
+  ],
+  "allCities": [
+    {
+      "id": 1,
+      "area": "آذرشهر",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 2,
+      "area": "اسکو",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 3,
+      "area": "اهر",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 4,
+      "area": "بستان آباد",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 5,
+      "area": "بناب",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 6,
+      "area": "تبریز",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 7,
+      "area": "جلفا",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 8,
+      "area": "سراب",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 9,
+      "area": "شبستر",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 10,
+      "area": "عجب شیر",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 11,
+      "area": "کلیبر",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 12,
+      "area": "مراغه",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 13,
+      "area": "مرند",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 14,
+      "area": "ملکان",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 15,
+      "area": "میانه",
+      "city": "آذربایجان شرقی"
+    },
+    {
+      "id": 16,
+      "area": "پلدشت",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 17,
+      "area": "پیرانشهر",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 18,
+      "area": "تکاب",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 19,
+      "area": "چالدران",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 20,
+      "area": "خوی",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 21,
+      "area": "سردشت",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 22,
+      "area": "سلماس",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 23,
+      "area": "شاهین دژ",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 24,
+      "area": "شوط",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 25,
+      "area": "ماکو",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 26,
+      "area": "مهاباد",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 27,
+      "area": "میاندوآب",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 28,
+      "area": "نقده",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 29,
+      "area": "ارومیه",
+      "city": "آذربایجان غربی"
+    },
+    {
+      "id": 30,
+      "area": "اردبیل",
+      "city": "اردبیل"
+    },
+    {
+      "id": 31,
+      "area": "بیله سوار",
+      "city": "اردبیل"
+    },
+    {
+      "id": 32,
+      "area": "پارس آباد",
+      "city": "اردبیل"
+    },
+    {
+      "id": 33,
+      "area": "خلخال",
+      "city": "اردبیل"
+    },
+    {
+      "id": 34,
+      "area": "کوثر",
+      "city": "اردبیل"
+    },
+    {
+      "id": 35,
+      "area": "گرمی",
+      "city": "اردبیل"
+    },
+    {
+      "id": 36,
+      "area": "مشگین شهر",
+      "city": "اردبیل"
+    },
+    {
+      "id": 37,
+      "area": "نمین",
+      "city": "اردبیل"
+    },
+    {
+      "id": 38,
+      "area": "نیر",
+      "city": "اردبیل"
+    },
+    {
+      "id": 39,
+      "area": "آران و بیدگل",
+      "city": "اصفهان"
+    },
+    {
+      "id": 40,
+      "area": "اردستان",
+      "city": "اصفهان"
+    },
+    {
+      "id": 41,
+      "area": "اصفهان",
+      "city": "اصفهان"
+    },
+    {
+      "id": 42,
+      "area": "برخوار و میمه",
+      "city": "اصفهان"
+    },
+    {
+      "id": 43,
+      "area": "تیران و کرون",
+      "city": "اصفهان"
+    },
+    {
+      "id": 44,
+      "area": "چادگان",
+      "city": "اصفهان"
+    },
+    {
+      "id": 45,
+      "area": "خمینی شهر",
+      "city": "اصفهان"
+    },
+    {
+      "id": 46,
+      "area": "خوانسار",
+      "city": "اصفهان"
+    },
+    {
+      "id": 47,
+      "area": "آران و بیدگل",
+      "city": "اصفهان"
+    },
+    {
+      "id": 48,
+      "area": "دولت آباد",
+      "city": "اصفهان"
+    },
+    {
+      "id": 49,
+      "area": "سمیرم",
+      "city": "اصفهان"
+    },
+    {
+      "id": 50,
+      "area": "شاهین شهر",
+      "city": "اصفهان"
+    },
+    {
+      "id": 51,
+      "area": "شهرضا",
+      "city": "اصفهان"
+    },
+    {
+      "id": 52,
+      "area": "فریدن",
+      "city": "اصفهان"
+    },
+    {
+      "id": 53,
+      "area": "فریدونشهر",
+      "city": "اصفهان"
+    },
+    {
+      "id": 54,
+      "area": "فلاورجان",
+      "city": "اصفهان"
+    },
+    {
+      "id": 55,
+      "area": "کاشان",
+      "city": "اصفهان"
+    },
+    {
+      "id": 56,
+      "area": "گلپایگان",
+      "city": "اصفهان"
+    },
+    {
+      "id": 57,
+      "area": "لنجان",
+      "city": "اصفهان"
+    },
+    {
+      "id": 58,
+      "area": "مبارکه",
+      "city": "اصفهان"
+    },
+    {
+      "id": 59,
+      "area": "نائین",
+      "city": "اصفهان"
+    },
+    {
+      "id": 60,
+      "area": "نجف آباد",
+      "city": "اصفهان"
+    },
+    {
+      "id": 61,
+      "area": "نطنز",
+      "city": "اصفهان"
+    },
+    {
+      "id": 62,
+      "area": "هرند",
+      "city": "اصفهان"
+    },
+    {
+      "id": 63,
+      "area": "کوهسار",
+      "city": "البرز"
+    },
+    {
+      "id": 64,
+      "area": "کرج",
+      "city": "البرز"
+    },
+    {
+      "id": 65,
+      "area": "نظرآباد",
+      "city": "البرز"
+    },
+    {
+      "id": 66,
+      "area": "هشتگرد",
+      "city": "البرز"
+    },
+    {
+      "id": 67,
+      "area": "ملارد",
+      "city": "البرز"
+    },
+    {
+      "id": 68,
+      "area": "اشتهارد",
+      "city": "البرز"
+    },
+    {
+      "id": 69,
+      "area": "طالقان",
+      "city": "البرز"
+    },
+    {
+      "id": 70,
+      "area": "فردیس",
+      "city": "البرز"
+    },
+    {
+      "id": 71,
+      "area": "گرمسار",
+      "city": "البرز"
+    },
+    {
+      "id": 72,
+      "area": "آبدانان",
+      "city": "ایلام"
+    },
+    {
+      "id": 73,
+      "area": "ایلام",
+      "city": "ایلام"
+    },
+    {
+      "id": 74,
+      "area": "ایوان",
+      "city": "ایلام"
+    },
+    {
+      "id": 75,
+      "area": "دره شهر",
+      "city": "ایلام"
+    },
+    {
+      "id": 76,
+      "area": "دهلران",
+      "city": "ایلام"
+    },
+    {
+      "id": 77,
+      "area": "شیروان و چرداول",
+      "city": "ایلام"
+    },
+    {
+      "id": 78,
+      "area": "مهران",
+      "city": "ایلام"
+    },
+    {
+      "id": 79,
+      "area": "بوشهر",
+      "city": "بوشهر"
+    },
+    {
+      "id": 80,
+      "area": "تنگستان",
+      "city": "بوشهر"
+    },
+    {
+      "id": 81,
+      "area": "جم",
+      "city": "بوشهر"
+    },
+    {
+      "id": 82,
+      "area": "دشتستان",
+      "city": "بوشهر"
+    },
+    {
+      "id": 83,
+      "area": "دشتی",
+      "city": "بوشهر"
+    },
+    {
+      "id": 84,
+      "area": "دیر",
+      "city": "بوشهر"
+    },
+    {
+      "id": 85,
+      "area": "دیلم",
+      "city": "بوشهر"
+    },
+    {
+      "id": 86,
+      "area": "کنگان",
+      "city": "بوشهر"
+    },
+    {
+      "id": 87,
+      "area": "گناوه",
+      "city": "بوشهر"
+    },
+    {
+      "id": 88,
+      "area": "آبپخش",
+      "city": "تهران"
+    },
+    {
+      "id": 89,
+      "area": "ارجمند",
+      "city": "تهران"
+    },
+    {
+      "id": 90,
+      "area": "اسلامشهر",
+      "city": "تهران"
+    },
+    {
+      "id": 91,
+      "area": "اندیشه",
+      "city": "تهران"
+    },
+    {
+      "id": 92,
+      "area": "بومهن",
+      "city": "تهران"
+    },
+    {
+      "id": 93,
+      "area": "پاکدشت",
+      "city": "تهران"
+    },
+    {
+      "id": 94,
+      "area": "پردیس",
+      "city": "تهران"
+    },
+    {
+      "id": 95,
+      "area": "پیشوا",
+      "city": "تهران"
+    },
+    {
+      "id": 96,
+      "area": "تجریش",
+      "city": "تهران"
+    },
+    {
+      "id": 97,
+      "area": "تهران",
+      "city": "تهران"
+    },
+    {
+      "id": 98,
+      "area": "دماوند",
+      "city": "تهران"
+    },
+    {
+      "id": 99,
+      "area": "رباط کریم",
+      "city": "تهران"
+    },
+    {
+      "id": 100,
+      "area": "رودهن",
+      "city": "تهران"
+    },
+    {
+      "id": 101,
+      "area": "ری",
+      "city": "تهران"
+    },
+    {
+      "id": 102,
+      "area": "شمیرانات",
+      "city": "تهران"
+    },
+    {
+      "id": 103,
+      "area": "شهریار",
+      "city": "تهران"
+    },
+    {
+      "id": 104,
+      "area": "صالح آباد",
+      "city": "تهران"
+    },
+    {
+      "id": 105,
+      "area": "صباشهر",
+      "city": "تهران"
+    },
+    {
+      "id": 106,
+      "area": "فیروزکوه",
+      "city": "تهران"
+    },
+    {
+      "id": 107,
+      "area": "قدس",
+      "city": "تهران"
+    },
+    {
+      "id": 108,
+      "area": "قرچک",
+      "city": "تهران"
+    },
+    {
+      "id": 109,
+      "area": "کهریزک",
+      "city": "تهران"
+    },
+    {
+      "id": 110,
+      "area": "کیلان",
+      "city": "تهران"
+    }
+  ],
+  "HighlightDigiSevices": [
+    {
+      "id": 1,
       "src": "./Images/DigiServisec/offer.png",
       "text": "تخفیف موبایل کارکرده"
     },
     {
-      "id":2,
+      "id": 2,
       "src": "./Images/DigiServisec/cheks.png",
       "text": "خرید چکی"
     },
     {
-      "id":3,
+      "id": 3,
       "src": "./Images/DigiServisec/giftCard.png",
       "text": "کارت هدیه"
     },
     {
-      "id":4,
+      "id": 4,
       "src": "./Images/DigiServisec/AmazingOffer.png",
       "text": "پیشنهاد دیجیکالا"
     },
     {
-      "id":5,
+      "id": 5,
       "src": "./Images/DigiServisec/digiclub.png",
       "text": "دیجی کلاب"
     },
     {
-      "id":6,
+      "id": 6,
       "src": "./Images/DigiServisec/BeASeller.png",
       "text": "فروشنده شوید"
     }
   ],
-  "DigiServesec":[
+  "DigiServesec": [
     {
-      "id":1,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-1.png",
-      "texx":"وام فوری"
+      "id": 1,
+      "src": "./Images/DigiServisec/DigikalaServisec-1.png",
+      "text": "وام فوری"
     },
     {
-      "id":2,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-2.png",
-      "texx":"خرید طلای دیجیتال"
+      "id": 2,
+      "src": "./Images/DigiServisec/DigikalaServisec-2.png",
+      "text": "خرید طلای دیجیتال"
     },
     {
-      "id":3,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-3.png",
-      "texx":"207 ببر! "
+      "id": 3,
+      "src": "./Images/DigiServisec/DigikalaServisec-3.png",
+      "text": "207 ببر! "
     },
     {
-      "id":4,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-4.png",
-      "texx":"محصولات بومی و محلی"
+      "id": 4,
+      "src": "./Images/DigiServisec/DigikalaServisec-4.png",
+      "text": "محصولات بومی و محلی"
     },
     {
-      "id":5,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-5.png",
-      "texx":"فروشگاه حضوری"
+      "id": 5,
+      "src": "./Images/DigiServisec/DigikalaServisec-5.png",
+      "text": "فروشگاه حضوری"
     },
     {
-      "id":6,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-6.png",
-      "texx":"دیجیکالا سرویس"
+      "id": 6,
+      "src": "./Images/DigiServisec/DigikalaServisec-6.png",
+      "text": "دیجیکالا سرویس"
     },
     {
-      "id":7,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-7.png",
-      "texx":"پلاس"
+      "id": 7,
+      "src": "./Images/DigiServisec/DigikalaServisec-7.png",
+      "text": "پلاس"
     },
     {
-      "id":8,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-8.png",
-      "texx":"دیجی استایل"
+      "id": 8,
+      "src": "./Images/DigiServisec/DigikalaServisec-8.png",
+      "text": "دیجی استایل"
     },
     {
-      "id":9,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-9.png",
-      "texx":"دیجیکالا بیزنس"
+      "id": 9,
+      "src": "./Images/DigiServisec/DigikalaServisec-9.png",
+      "text": "دیجیکالا بیزنس"
     },
     {
-      "id":10,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-10.png",
-      "texx":"دیجیکالا مهر"
+      "id": 10,
+      "src": "./Images/DigiServisec/DigikalaServisec-10.png",
+      "text": "دیجیکالا مهر"
     },
     {
-      "id":11,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-11.png",
-      "texx":"پیندو"
+      "id": 11,
+      "src": "./Images/DigiServisec/DigikalaServisec-11.png",
+      "text": "پیندو"
     },
     {
-      "id":12,
-      "src":"../../public/Images/DigiServisec/DigikalaServisec-12.png",
-      "texx":"فیدیبو"
+      "id": 12,
+      "src": "./Images/DigiServisec/DigikalaServisec-12.png",
+      "text": "فیدیبو"
+    }
+  ],
+  "megaMenu": [
+    {
+      "id": 1,
+      "text": "موبایل",
+      "src": "./Images/SVG/megaMenuIcon1.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon1red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "کالای دیجیتال",
+      "src": "./Images/SVG/megaMenuIcon2.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon2red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "خانه و آشپرخانه",
+      "src": "./Images/SVG/megaMenuIcon3.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon3red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "آرایشی بهداشتی",
+      "src": "./Images/SVG/megaMenuIcon4.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon4red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "خودرو و موتور سیکلت",
+      "src": "./Images/SVG/megaMenuIcon5.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon5red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "لوازم خانگی برقی",
+      "src": "./Images/SVG/megaMenuIcon6.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon6red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "ابزارآلات و تجهیزات",
+      "src": "./Images/SVG/megaMenuIcon7.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon7red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "مد و پوشاک",
+      "src": "./Images/SVG/megaMenuIcon8.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon8red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "طلا و نقره",
+      "src": "./Images/SVG/megaMenuIcon9.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon9red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "تجهیزات پزشکی و سلامت",
+      "src": "./Images/SVG/megaMenuIcon10.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon10red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "کتاب لوازم تحریر و هنر",
+      "src": "./Images/SVG/megaMenuIcon11.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon11red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "ورزش و سفر",
+      "src": "./Images/SVG/megaMenuIcon12.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon12red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "کارت هدیه و گیفت کارت",
+      "src": "./Images/SVG/megaMenuIcon13.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon13red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "کالای خوراکی و اساسی",
+      "src": "./Images/SVG/megaMenuIcon14.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon14red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "اسباب بازی",
+      "src": "./Images/SVG/megaMenuIcon15.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon15red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی آیفون"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی سامسونگ"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی شیائومی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی نوکیا "
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی آنر"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی ناتینگ فون"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی ریلمی"
+            },
+            {
+              "id": 8,
+              "Subtext": "گوشی موتورلا"
+            },
+            {
+              "id": 9,
+              "Subtext": "گوشی تی سی ال"
+            },
+            {
+              "id": 10,
+              "Subtext": "گوشی هواوی"
+            },
+            {
+              "id": 11,
+              "Subtext": "گوشی داریا"
+            },
+            {
+              "id": 12,
+              "Subtext": "گوشی پیکسل"
+            },
+            {
+              "id": 13,
+              "Subtext": "گوشی اوپو"
+            },
+            {
+              "id": 14,
+              "Subtext": "گوشی آلکاتل"
+            },
+            {
+              "id": 15,
+              "Subtext": "گوشی جی ال ایکس"
+            },
+            {
+              "id": 16,
+              "Subtext": "گوشی وکال"
+            },
+            {
+              "id": 17,
+              "Subtext": "گوشی وان پلاس"
+            },
+            {
+              "id": 18,
+              "Subtext": "گوشی جنرال لوکس"
+            },
+            {
+              "id": 19,
+              "Subtext": "گوشی دوجی"
+            },
+            {
+              "id": 20,
+              "Subtext": "گوشی بلک ویو"
+            },
+            {
+              "id": 21,
+              "Subtext": "قیمت گوشی"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "boldtext": "گوشی بر اساس قیمت",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "گوشی ارزان"
+            },
+            {
+              "id": 2,
+              "Subtext": "گوشی موبایل قسطی"
+            },
+            {
+              "id": 3,
+              "Subtext": "گوشی موبایل تا 2 میلیون تومان"
+            },
+            {
+              "id": 4,
+              "Subtext": "گوشی موبایل تا 5 میلیون تومان"
+            },
+            {
+              "id": 5,
+              "Subtext": "گوشی موبایل تا 7 میلیون تومان"
+            },
+            {
+              "id": 6,
+              "Subtext": "گوشی موبایل تا 15 میلیون تومان"
+            },
+            {
+              "id": 7,
+              "Subtext": "گوشی موبایل بالای 15 میلیون تومان"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "لوازم جانبی گوشی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شارژر گوشی"
+            },
+            {
+              "id": 2,
+              "Subtext": "شارژر وایرلس"
+            },
+            {
+              "id": 3,
+              "Subtext": "قاب و کاور گوشی"
+            },
+            {
+              "id": 4,
+              "Subtext": "گلس گوشی"
+            },
+            {
+              "id": 5,
+              "Subtext": "هولدر گوشی موبایل"
+            },
+            {
+              "id": 6,
+              "Subtext": "کابل شارژ و مبدل"
+            },
+            {
+              "id": 7,
+              "Subtext": "پاوربانک (شارژر همراه)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "محصولات بومی و محلی",
+      "src": "./Images/SVG/megaMenuIcon16.svg",
+      "srcHover": "./Images/SVG/megaMenuIcon16red.svg",
+      "subMenu": [
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": []
+        },
+        {
+          "id": 2,
+          "boldtext": "خواروبار محلی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "برنج محلی"
+            },
+            {
+              "id": 2,
+              "Subtext": "روغن محلی"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "boldtext": "صبحانه محلی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "عسل طبیعی"
+            },
+            {
+              "id": 2,
+              "Subtext": "حلوا شکری, ارده و کنجد"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "boldtext": "کیک و شیرینی خانگی",
+          "items": [
+            {
+              "id": 1,
+              "Subtext": "شیرینی خانگی"
+            },
+            {
+              "id": 2,
+              "Subtext": "کیک و کلوچه محلی"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "boldtext": "برند های مختلف گوشی موبایل",
+          "items": []
+        }
+      ]
+    }
+  ],
+  "SearchBarItems": [
+    {
+      "id": 1,
+      "text": "قمقمه مدل ورزشی"
+    },
+    {
+      "id": 2,
+      "text": "میز و صندلی غذاخوری"
+    },
+    {
+      "id": 3,
+      "text": "کولر گازی جنرال"
+    },
+    {
+      "id": 4,
+      "text": "PlayStation 5 slim"
+    },
+    {
+      "id": 5,
+      "text": "چراغ خواب گوی"
+    },
+    {
+      "id": 6,
+      "text": "iPhone 16 Pro"
     }
   ]
 }

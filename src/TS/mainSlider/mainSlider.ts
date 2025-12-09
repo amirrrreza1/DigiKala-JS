@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { MainSliderType } from "../global";
 
 const mainSlider = async (): Promise<void> => {
   try {
-    let data= await dataFetcher("/mainSlider");
-    const pages = data.map((item: MainSliderType) => {
+    const mainSliderData = data.mainSlider as MainSliderType[];
+    const pages = mainSliderData.map((item: MainSliderType) => {
       return `<swiper-slide><img class="rounded-[20px] lg:rounded-none" src="${item.src}" alt=""></swiper-slide>`;
     });
 

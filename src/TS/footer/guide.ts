@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { GuideType } from "../global";
 
 const guide = async (): Promise<void> => {
   try {
-    let data = await dataFetcher("/guide");
-    const items = data.map((item: GuideType) => {
+    const guideData = data.guide as GuideType[];
+    const items = guideData.map((item: GuideType) => {
       return `<a class="text-[#82858B]" href="${item.href}">
           ${item.text}
         </a>`;

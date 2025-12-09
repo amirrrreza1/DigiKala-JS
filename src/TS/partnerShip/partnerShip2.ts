@@ -1,11 +1,11 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { partnerShipType } from "../global";
 
 
 const partnerShip2 = async () => {
   try {
-    let data= await dataFetcher("/partnerShip2");
-        const PartnerShip2 = data.map((item: partnerShipType) => {
+    const partnerShip2Data = data.partnerShip2 as partnerShipType[];
+        const PartnerShip2 = partnerShip2Data.map((item: partnerShipType) => {
           return `<div class="w-full lg:w-[48%]">
         <img class="rounded-[20px] m-auto" src="${item.src}" alt="${item.alt}">
       </div>`;

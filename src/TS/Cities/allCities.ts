@@ -1,9 +1,9 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { AllCityType } from "../global";
 const allCities = async () => {
   try {
-    let data  = await dataFetcher("/allCities");
-    const AllCities = data.map((item: AllCityType) => {
+    const allCitiesData  = data.allCities as AllCityType[];
+    const AllCities = allCitiesData.map((item: AllCityType) => {
       return `        <div class="city-item text-[16px]  flex justify-between items-center cursor-pointer" data-city="${item.city}" data-area="${item.area}">
           <div class="">${item.area} <span class="text-black/60">در ${item.city}</span>
           </div>

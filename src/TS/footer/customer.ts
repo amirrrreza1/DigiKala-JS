@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { CustomerType } from "../global";
 
 const customer = async (): Promise<void> => {
   try {
-    let data = await dataFetcher("/customer");
-    const items = data.map((item: CustomerType) => {
+    const customerData = data.customer as CustomerType[];
+    const items = customerData.map((item: CustomerType) => {
       return `<a class="text-[#82858B]" href="${item.href}">
           ${item.text}
         </a>`;

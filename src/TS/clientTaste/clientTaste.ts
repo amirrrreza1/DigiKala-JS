@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { clientTasteType } from "../global";
 
 const clientTaste = async () => {
   try {
-    let data = await dataFetcher("/clientTaste");
-    const ClientTasteItem = data.map((item: clientTasteType) => {
+    const clientTasteData = data.clientTaste as clientTasteType[];
+    const ClientTasteItem = clientTasteData.map((item: clientTasteType) => {
       return `<div class="w-full md:w-1/2 lg:w-1/4 p-[20px] flex flex-col gap-3">
                 <div class="flex flex-col gap-y-2">
                     <div class="">${item.category}</div>

@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { selectedOfferType } from "../global";
 
 const selectedOffer = async () => {
   try {
-    let data = await dataFetcher("/selectedOffer");
-    const SelectedOffer = data.map((item: selectedOfferType) => {
+    const selectedOfferData = data.selectedOffer as selectedOfferType[];
+    const SelectedOffer = selectedOfferData.map((item: selectedOfferType) => {
       return `<div class="w-[50%] lg:w-[20%] 2xl:w-[16.5%] p-3 border-r-[1px] border-b-[1px]">
           <div class="w-full flex justify-center items-center"><img width="150px" height="150px" src="${item.src}"
               alt="SelectedOffer${item.id}"></div>

@@ -1,11 +1,11 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { MegaMenuItemType } from "../global";
 
 const megaMenu = async () => {
   try {
-    let data = await dataFetcher("/megaMenu");
+    const megaMenuData = data.megaMenu as MegaMenuItemType[];
 
-    const Items = data.map((item: MegaMenuItemType, index: number) => {
+    const Items = megaMenuData.map((item: MegaMenuItemType, index: number) => {
       return `
       <div class="flex justify-start items-center p-1 ${
         index === 0
@@ -29,10 +29,10 @@ const megaMenu = async () => {
         const img = item.querySelector("img") as HTMLImageElement;
         if (idx === index) {
           item.classList.add("bg-white", "text-[#ED1944]");
-          if (img) img.src = data[idx].srcHover;
+          if (img) img.src = megaMenuData[idx].srcHover;
         } else {
           item.classList.remove("bg-white", "text-[#ED1944]");
-          if (img) img.src = data[idx].src;
+          if (img) img.src = megaMenuData[idx].src;
         }
       });
     };
@@ -91,9 +91,9 @@ const megaMenu = async () => {
     };
 
     setActiveItem(0);
-    renderDetails(data[0]);
+    renderDetails(megaMenuData[0]);
 
-    data.forEach((item: any, index: number) => {
+    megaMenuData.forEach((item: any, index: number) => {
       const element = document.getElementById(`item-${index}`);
 
       element?.addEventListener("mouseenter", () => {

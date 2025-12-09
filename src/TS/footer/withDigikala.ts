@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { WithDigikalaType } from "../global";
 
 const withDigikala = async (): Promise<void> => {
   try {
-    let data = await dataFetcher("/withDigikala");
-    const items = data.map((item: WithDigikalaType) => {
+    const withDigikalaData = data.withDigikala as WithDigikalaType[];
+    const items = withDigikalaData.map((item: WithDigikalaType) => {
       return `<a class="text-[#82858B]" href="${item.href}">
           ${item.text}
         </a>`;

@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { iconsType } from "../global";
 
 const iconItems = async (): Promise<void> => {
   try {
-    let data = await dataFetcher("/icons");
-    const iconItems = data
+    const iconsData = data.icons as iconsType[];
+    const iconItems = iconsData
       .map((item: iconsType) => {
         return `<a href="#"
         class="w-[20%] lg:w-[10%] md:w-[18%] h-fit p-[20px] flex justify-between items-center flex-col gap-y-2">

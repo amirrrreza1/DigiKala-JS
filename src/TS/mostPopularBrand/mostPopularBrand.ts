@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { mostPopularBrandsType } from "../global";
 
 const mostPopularBrands = async () => {
   try {
-    let data= await dataFetcher("/mostPopularBrands");
-    const MostPopularBrandsItem = data.map((item: mostPopularBrandsType) => {
+    const mostPopularBrandsData = data.mostPopularBrands as mostPopularBrandsType[];
+    const MostPopularBrandsItem = mostPopularBrandsData.map((item: mostPopularBrandsType) => {
       return `<swiper-slide class="flex justify-center items-center"><img class="w-[150px] h-[120px] py-[10px] px-[20px] object-contain" src="${item.src}" alt="${item.alt}"></swiper-slide>`;
     });
 

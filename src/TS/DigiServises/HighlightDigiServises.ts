@@ -1,10 +1,10 @@
-import dataFetcher from "../dataFetcher";
+import data from "../../DataBase/db.json";
 import { HighlightDigiServiceType } from "../global";
 
 const HighlightDigiServeses = async () => {
   try {
-    let data = await dataFetcher("/HighlightDigiSevices");
-    const HighlightDigiServeses = data.map(
+    const highlightDigiServicesData = data.HighlightDigiSevices as HighlightDigiServiceType[];
+    const HighlightDigiServeses = highlightDigiServicesData.map(
       (item: HighlightDigiServiceType, index: Number) => {
         return `
       <div class="w-[80px] flex flex-col justify-center items-center gap-2 cursor-pointer mb-2">
